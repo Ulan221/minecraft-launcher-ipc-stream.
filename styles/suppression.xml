@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<!DOCTYPE suppressions PUBLIC "-//Puppy Crawl//DTD Suppressions 1.1//EN" "suppressions_1_1.dtd">
+<suppressions>
+    <!-- Suppress MissingJavadoc in the api packages -->
+    <suppress checks="MissingJavadoc.*" files="[\\/]api[\\/]" />
+    <suppress checks="MissingJavadoc.*" files="[\\/]testsrc[\\/]" />
+</suppressions>
